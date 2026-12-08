@@ -2,9 +2,12 @@
 
 **TaskFlow Pro**, ReactJS, TypeScript ve Tailwind CSS kullanılarak geliştirilmiş; tarayıcı tabanlı `LocalStorage` veri kalıcılığına sahip, tam kapsamlı (CRUD) bir görev ve proje yönetim uygulamasıdır.
 
-## Ekran Görüntüsü
 
-![TaskFlow Pro Uygulama Önizlemesi](./public/screenshots/app-preview.png)
+## Ekran Görüntüleri
+
+![Genel Görünüm](./public/screenshots/app-preview.png)
+![Tamamlanan Görevler Filtresi](./public/screenshots/completed-filter.png)
+![Görev Güncelleme Modalı](./public/screenshots/edit-modal.png)
 
 ## Temel Özellikler (CRUD)
 
