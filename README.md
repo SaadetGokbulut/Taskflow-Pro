@@ -2,6 +2,7 @@
 
 **TaskFlow Pro**, ReactJS, TypeScript ve Tailwind CSS kullanılarak geliştirilmiş; tarayıcı tabanlı `LocalStorage` veri kalıcılığına sahip, tam kapsamlı (CRUD) bir görev ve proje yönetim uygulamasıdır.
 
+**Canlı Uygulama (Netlify):** [https://taskflow-pro0.netlify.app](https://taskflow-pro0.netlify.app)
 
 ## Ekran Görüntüleri
 
@@ -26,7 +27,8 @@
 ## Kurulum ve Çalıştırma
 
 ```bash
-git clone https://github.com/KULLANICI_ADINIZ/taskflow-pro.git
+git clone https://github.com/SaadetGokbulut/Taskflow-Pro.git
+cd Taskflow-Pro
 cd taskflow-pro
 npm install
 npm run dev
